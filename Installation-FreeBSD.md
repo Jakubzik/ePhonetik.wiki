@@ -22,8 +22,14 @@ Lege in PostgreSQL den user "postgres" an mit
 
 ### Node & NPM
 
-Installiere node per
+Installiere node per   
 `$ cd /usr/ports/www/node`    
-`$ sudo make install clean`
+`$ sudo make install clean`   
+(Mit Voreinstellungen).
+
+Installiere npm per   
+`$ cd /usr/ports/www/npm`    
+`$ sudo make install clean`   
+(Mit Voreinstellungen, derzeit insbesondere node als Backend.).
 
 ### ePhonetik
