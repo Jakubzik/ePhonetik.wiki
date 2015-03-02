@@ -10,6 +10,7 @@ Installiere PostgreSQL auf FreeBSD per
 
 (Die Voreinstellungen für die Installation werden übernommen)
 
+Füge in `/etc/rc.conf` die Zeile `postgresql_enable="YES"` ein, um den Datenbankserver beim Systemstart zu starten.
 ### Node
 
 ### ePhonetik
