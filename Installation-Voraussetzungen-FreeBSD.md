@@ -1,6 +1,3 @@
-# Installiere ePhonetik auf FreeBSD Server
-
-## Voraussetzungen
 ### PostgreSQL DB
 Installiere PostgreSQL auf FreeBSD per    
 `$ cd /usr/ports/databases/postgresql94-server/`    
@@ -37,4 +34,3 @@ Installiere per
 `$ cd /usr/ports/devel/git`   
 `$ sudo make install clean`   
 
-## Installation ePhonetik
