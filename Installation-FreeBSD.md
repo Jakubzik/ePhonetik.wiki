@@ -32,4 +32,9 @@ Installiere npm per
 `$ sudo make install clean`   
 (Mit Voreinstellungen, derzeit insbesondere node als Backend.).
 
-### ePhonetik
+## Git   
+Installiere per   
+`$ cd /usr/ports/devel/git`   
+`$ sudo make install clean`   
+
+## Installation ePhonetik
